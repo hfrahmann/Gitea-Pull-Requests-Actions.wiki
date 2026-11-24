@@ -39,7 +39,8 @@ plugin.
 
 ## Settings
 
-Choose how often runs and checks are refreshed, whether refreshing pauses while the IDE is in the background, whether
-you get notified when runs finish, and more.
+Under *Settings | Tools | Gitea*, choose how often runs and checks are refreshed and whether refreshing pauses while the
+IDE is in the background. The pages *Pull Requests*, *Actions* and *MCP* below it hold the rest, for example whether
+you get notified when runs finish.
 
 ![Gitea settings](images/int-02-settings-general.png)
